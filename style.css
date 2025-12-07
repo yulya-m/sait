@@ -1,0 +1,1129 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url(fonts/Montserrat/Montserrat-Regular.ttf);
+}
+@font-face {
+    font-family: 'Anton';
+    src: url(fonts/Anton/Anton-Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background: url(img/Background.jpg) center center;
+    background-size: contain;
+    height: 840px;
+}
+.logo{
+    background: url(img/FOX.png) center center;
+    background-size: cover;
+    width: 40px;
+    height: 27px;
+    margin-top: 23px;
+}
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+nav ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 54px;
+    margin-top: 36px;
+}
+nav li{
+    list-style-type: none;
+}
+nav a{
+    color: #A9A9AA;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    font-family: 'Montserrat';
+}
+nav a:hover{
+    color: #FE390C;
+}
+nav button{
+    max-width: 92px;
+    max-height: 39px;
+    background-color: transparent;
+    border-radius: 4px;
+    border: 1px solid #FE390C;
+    margin-top: 24px;
+}
+nav button p{
+    color: #FE390C;
+    font-size: 12px;
+    padding-bottom: 12px;
+    padding-right: 16px;
+    padding-top: 12px;
+    padding-left: 14px;
+    font-weight: 600;
+    font-family: 'Montserrat';
+}
+header .flex{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+header .icon{
+    width: 42px;
+    height: 42px;
+}
+header .icon1{
+    background: url(img/Group\ 18716.png) center center;
+    background-size: cover;
+}
+header .icon2{
+    background: url(img/Group\ 18717.png) center center;
+    background-size: cover;
+    margin-top: 32px;
+}
+header .icon3{
+    background: url(img/Group\ 18714.png) center center;
+    background-size: cover;
+    margin-top: 32px;
+}
+header .icon4{
+    background: url(img/Group\ 18715.png) center center;
+    background-size: cover;
+    margin-top: 32px;
+}
+header .media{
+    margin-top: 210px;
+    float: right;
+}
+.im{
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+.im p{
+    color:white;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -4%;
+    font-family: 'Montserrat';
+}
+.im .orange{
+    color: #FE390C;
+    margin-right: 5px;
+}
+.hello{
+    margin-top: 220px;
+}
+.hello h1{
+    color: white;
+    font-size: 130px;
+    letter-spacing: 1.5%;
+    line-height: 154px;
+    margin-top: 12px;
+    font-family: 'Anton';
+}
+.prof{
+    color: white;
+    font-size: 16px;
+    letter-spacing: -4%;
+    font-weight: 700;
+    line-height: 30px;
+    margin-top: 12px;
+    font-family: 'Montserrat';
+}
+.hello button{
+    width: 106px;
+    height: 47px;
+    background-color: #FE390C;
+    border-radius: 4px;
+    border: #FE390C;
+    padding-top: 16px;
+    padding-right: 24px;
+    padding-bottom: 16px;
+    padding-left: 24px;
+    margin-top: 24px;
+    cursor: pointer;
+}
+.hello button p{
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 100%;
+    font-family: 'Montserrat';
+}
+.about .flex{
+    display: flex;
+    gap: 63px;
+    flex-wrap: wrap;
+}
+.about .one{
+    margin-left: 150px;
+    margin-top: 91px;
+}
+.about .flex .flex1, .flex2, .flex3{
+    display: flex;
+    align-items: center;
+}
+.about .flex3{
+    gap: 24px;
+}
+.about .flex1{
+    margin-top: 32px;
+    float: right;
+}
+.about .flex2{
+    margin-top: 123px;
+}
+.about .flex .flex1 p{
+    color: #111214;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -4%;
+    line-height: 20px;
+    text-align: right;
+    width: 60%;
+    font-family: 'Montserrat';
+}
+.about .flex .flex2 p{
+    color: #111214;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -4%;
+    line-height: 20px;
+    text-align: left;
+    width: 25%;
+    font-family: 'Montserrat';
+}
+.about h2{
+    color: #111214;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    font-family: 'Anton';
+}
+.about .two{
+    margin-left: 61px;
+}
+.about .three{
+    margin-top: 127px;
+    margin-left: 65px;
+    width: 44%;
+}
+.about .flex .three p.gray{
+    color: #A9A9AA;
+    font-size: 14px;
+    letter-spacing: -2%;
+    line-height: 32px;
+    font-weight: 500;
+    width: 63%; 
+    margin-left: 85px;
+    margin-bottom: 16px;
+    font-family: 'Montserrat';
+}
+.about .flex .flex1 .num{
+    color: #FE390C;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    font-family: 'Anton';
+}
+.about .flex .flex2 .num{
+    color: #FE390C;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    font-family: 'Anton';
+}
+.about .flex .flex3 .num{
+    color: #FE390C;
+    font-size: 80px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    font-family: 'Anton';
+}
+.about .img1{
+    background: url(img/Image\(1\).png) center center;
+    background-size: cover;
+    width: 230px;
+    height: 256.58px;
+}
+.about .img2{
+    background: url(img/Image\(3\).png) center center;
+    background-size: cover;
+    width: 230px;
+    height: 256.58px;
+    margin-top: 35px;
+    margin-bottom: 86px;
+}
+.trusted{
+    height: 310px;
+    background-color: #F7F7F7;
+}
+.partners .icon1{
+    background: url(img/behance.png) center center;
+    background-size: cover;
+    width: 145px;
+    height: 28px;
+}
+.partners .icon2{
+    background: url(img/slack.png) center center;
+    background-size: cover;
+    width: 114px;
+    height: 28px;
+}
+.partners .icon3{
+    background: url(img/dribbble.png) center center;
+    background-size: cover;
+    width: 117px;
+    height: 28px;
+}
+.partners .icon4{
+    background: url(img/twilio.png) center center;
+    background-size: cover;
+    width: 95px;
+    height: 28px;
+}
+.partners .icon5{
+    background: url(img/github.png) center center;
+    background-size: cover;
+    width: 105px;
+    height: 28px;
+}
+.partners{
+    display: flex;
+    flex-wrap: wrap;align-items: center;
+    justify-content: center;
+    gap: 89px;
+    padding-top: 85px;
+}
+.work{
+    background: url(img/Bg.jpg) center center;
+    background-size: cover;
+    max-width: 1140px;
+    margin: 0 auto;
+    margin-top: -115px;
+}
+.work .lets{
+    color: white;
+    font-size: 40px;
+    letter-spacing: 2%;
+    line-height: 100%;
+    padding-top: 73px;
+    text-align: center;
+    font-family: 'Anton';
+}
+.work .orange{
+    width: 143px;
+    height: 47px;
+    border-radius: 4px;
+    background-color: #FE390C;
+    border: #FE390C;
+    margin: 0 auto;
+    display: flex;
+    margin-top: 32px;
+    padding-top: 16px;
+    padding-right: 24px;
+    padding-bottom: 16px;
+    padding-left: 24px;
+}
+.work .orange p{
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0%;
+    font-family: 'Montserrat';
+}
+.dow{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: transparent;
+    border: transparent;
+    align-items: center;
+    gap: 8px;
+    margin: 0 auto;
+    padding-top: 20px;
+    padding-bottom: 79px;
+}
+.dow .icon{
+    background: url(img/Vector.png) center center;
+    background-size: cover;
+    width: 16px;
+    height: 16px;
+}
+.dow p{
+    color: #A9A9AA;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: -4%;
+    font-family: 'Montserrat';
+}
+.service{
+    margin-top: 109px;
+}
+.service .flex{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+.service .num{
+    color: #FE390C;
+    font-size: 80px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    font-family: 'Anton';
+}
+h2{
+    color: #111214;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    font-family: 'Anton';
+}
+section{
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1103px;
+    margin: 0 auto;
+    gap: 61px;
+}
+section .card{
+    background-color: #F7F7F7;
+    width: 20%;
+    margin-top: 57px;
+}
+.card .naz{
+    color: #111214;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -4%;
+    line-height: 30px;
+    margin-left: 20px;
+    margin-top: 24px;
+    font-family: 'Montserrat';
+}
+.card .text{
+    color: #A9A9AA;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    line-height: 24px;
+    width: 80%;
+    margin-left: 20px;
+    margin-top: 8px;
+    margin-bottom: 31px;
+    font-family: 'Montserrat';
+}
+.card .icon{
+    width: 32px;
+    height: 32px;
+    margin-left: 20px;
+    margin-top: 29px;
+}
+.card .icon1{
+    background: url(img/Combined-Shape.png) center center;
+    background-size: cover;
+}
+.card .icon2{
+    background: url(img/Combined-Shape1.png) center center;
+    background-size: cover;
+}
+.card .icon3{
+    background: url(img/Combined-Shape2.png) center center;
+    background-size: cover;
+}
+.card .icon4{
+    background: url(img/square-root_13110747.png) center center;
+    background-size: cover;
+}
+section .card:hover{
+    background: #FE390C;
+}
+section .card:hover .naz{
+    color: white;
+}
+section .card:hover .text{
+    color: #FFD7CE;
+}
+.portfolio{
+    background-color: #F7F7F7;
+    margin-top: 72px;
+}
+.portfolio .flex1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.portfolio .flex{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+}
+.portfolio .flex .num{
+    font-size: 80px;
+    color: #FE390C;
+    line-height: 100%;
+    letter-spacing: 2%;
+    margin-top: 72px;
+    font-family: 'Anton';
+}
+.portfolio h2{
+    margin-top: 75px;
+}
+.portfolio ul{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+    margin-top: 85px;
+}
+.portfolio li{
+    list-style-type: none;
+    color: #A9A9AA;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 100%;
+    font-family: 'Montserrat';
+}
+.portfolio li:hover{
+    color: #FE390C;
+    border: 1px solid #FE390C;
+    border-radius: 4px;
+    padding: 12px 16px 12px 16px;
+}
+.flex1 .btn{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 83px;
+}
+.btn button{
+    width: 40px;
+    height: 40px;
+    background-color: #FE390C;
+    border: #FE390C;
+}
+.btn p{
+    color: white;
+    font-size: 25px;
+    margin-bottom: 3px;
+    font-family: 'Montserrat';
+}
+.portfolio .flex2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 103px;
+    padding-bottom: 116px;
+}
+.flex2 .img{
+    width: 364px;
+    height: 249px;
+}
+.flex2 .img1{
+    background: url(img/8b57016c2cf8650aaca29dad90a874c411e1d7c1.jpg) center center;
+    background-size: cover;
+}
+.flex2 .img2{
+    background: url(img/Image\(2\).jpg) center center;
+    background-size: cover;
+}
+.flex2 .img3{
+    background: url(img/Image\(3\).jpg) center center;
+    background-size: cover;
+}
+.testmonial .flex{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.testmonial .img{
+    background: url(img/Image.jpg) center center;
+    background-size: cover;
+    width: 364px;
+    height: 422px;
+    margin-top: 120px;
+    margin-right: 121px;
+    margin-left: 115px;
+}
+.testmonial .flex1{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+}
+.testmonial .flex1 .num{
+    font-size: 80px;
+    color: #FE390C;
+    line-height: 100%;
+    letter-spacing: 2%;
+    font-family: 'Anton';
+}
+.testmonial .znac{
+    color: #FE390C;
+    font-size: 40px;
+    margin-top: 20px;
+    font-family: 'Anton';
+}
+.testmonial .basic{
+    color: #111214;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    line-height: 32px;
+    width: 74%;
+    font-family: 'Montserrat';
+}
+.testmonial .orange{
+    color: #FE390C;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -4%;
+    line-height: 30px;
+    margin-top: 32px;
+    font-family: 'Montserrat';
+}
+.testmonial .gray{
+    color: #A9A9AA;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -4%;
+    line-height: 20px;
+    font-family: 'Montserrat';
+}
+.testmonial .text p{
+    color: #A9A9AA;
+    font-size: 24px;
+    line-height: 100%;
+    font-family: 'Anton';
+}
+.text .btn p{
+    color: white;
+    font-size: 25px;
+    margin-bottom: 3px;
+    font-family: 'Montserrat';
+}
+.text .btn{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 300px;
+}
+.test{
+    width: 36%;
+    margin-top: 60px;
+}
+.testmonial .text{
+    margin-right: 150px;
+    margin-left: 122px;
+    margin-top: 170px;
+}
+.contact{
+    background: url(img/Bg\(1\).jpg) center center;
+    background-size: cover;
+    margin-top: 120px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.contact .flex1{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+    margin-top: 56px;
+}
+.contact .flex1 .num{
+    font-size: 80px;
+    color: #FE390C;
+    line-height: 100%;
+    letter-spacing: 2%;
+    font-family: 'Anton';
+}
+.contact .icon{
+    width: 24px;
+    height: 24px;
+}
+.contact .icon1{
+    background: url(img/Call.png) center center;
+    background-size: cover;
+}
+.contact .icon2{
+    background: url(img/Message.png) center center;
+    background-size: cover;
+}
+.contact .icon3{
+    background: url(img/location\ \(3\)\ 1.png) center center;
+    background-size: cover;
+}
+.contact .flex2, .contact .flex3, .contact.flex4{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 11px;
+}
+.contact .flex2{
+    margin-top: 55px;
+    margin-bottom: 42px;
+}
+.contact .flex3{
+    margin-bottom: 42px;
+}
+.contact .flex4{
+    margin-bottom: 64px;
+}
+.contact .flex5{
+    margin-bottom: 54px;
+}
+.contact .one{
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: -2%;
+    margin-bottom: 9px;
+    font-family: 'Montserrat';
+}
+.contact .two{
+    color: #A9A9AA;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: -2%;
+    font-family: 'Montserrat';
+}
+.contact .flex5{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+.contact .flex5 .icon{
+    width: 42px;
+    height: 42px;
+}
+.contact .flex5 .icon1{
+    background: url(img/Group\ 18716.png) center center;
+    background-size: cover;
+}
+.contact .flex5 .icon2{
+    background: url(img/Group\ 18717.png) center center;
+    background-size: cover;
+}
+.contact .flex5 .icon3{
+    background: url(img/Group\ 18714.png) center center;
+    background-size: cover;
+}
+.contact .flex5 .icon4{
+    background: url(img/Group\ 18715.png) center center;
+    background-size: cover;
+}
+.contact h2{
+    color: white;
+}
+.send .flex1 p{
+    color: white;
+    font-size: 24px;
+    line-height: 100%;
+    gap: 0;
+    font-family: 'Anton';
+}
+.send .flex1 .orange{
+    color: #FE390C;
+    font-family: 'Anton';
+}
+.send .flex2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: left;
+    margin-bottom: 32px;
+    margin-top: 64px;
+}
+.send .flex2, .message p{
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: -2%;
+    font-family: 'Montserrat';
+}
+.send input{
+    height: 124px;
+    background-color: #CACDD11A;
+    color:#A9A9AA;
+    border-radius: 2px;
+    border: transparent;
+    padding-right: 490px;
+    padding-left: 16px;
+    margin-top: 12px;
+    font-family: 'Montserrat';
+}
+.send .flex2 input{
+    height: 54px;
+    padding-right: 128px;
+    padding-left: 16px;
+}
+.send button{
+    background-color: #FE390C;
+    border: #FE390C;
+    border-radius: 4px;
+    padding: 16px 24px 16px 24px;
+    margin-top: 48px;
+    margin-bottom: 51px;
+    cursor: pointer;
+}
+.send button p{
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-family: 'Montserrat';
+}
+footer{
+    background: #0C0C0E;
+}
+footer .flex{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+}
+footer p{
+    color: #A9A9AA;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -4%;
+    line-height: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-family: 'Montserrat';
+}
+footer .white{
+    color: #ffffff;
+}
+.burger-menu{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    position: absolute;
+    top: 20px;
+    right: -286px;
+    z-index: 1001;
+}
+.burger-menu span{
+    width: 25px;
+    height: 3px;
+    background: #57595D;
+    margin: 3px 0;
+}
+.modal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+}
+h3{
+    margin: 0 0 20px 0;
+    font-size: 24px;
+}
+.modal-content{
+    background: #FE390C;
+    opacity: 85%;
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 20px;
+    color: white;
+    position: absolute;
+    top: 20%;
+    left: 67%;
+}
+@media(max-width: 375px){
+    header{
+        background: url(img/Background.jpg) center center;
+        background-size: cover;
+        height: 840px;
+    }
+    .slider-container{
+        display: block;
+        position: relative;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+    .slider-container .flex2{
+        display: flex;
+        transition: transform 0.5s ease;
+    }
+    .slide{
+        display: none;
+    }
+    .slide.active{
+        display: block;
+    }
+    .burger-menu{
+        display: flex;
+    }
+    header .media{
+        margin-top: 295px;
+    }
+    nav button{
+        display: none;
+    }
+    header .flex{
+        margin-left: 16px;
+    }
+    .hello h1{
+        font-size: 58px;
+        line-height: 123%;
+    }
+    nav{
+        justify-content:left;
+        margin-left: 16px;
+        position: relative;
+        display: block;
+        position: fixed;
+    }
+    nav ul.active{
+        display: block;
+        padding-top: 30px;
+    }
+    nav ul{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        display: block;
+    }
+    #navMenu{
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+    }
+    #navMenu.active{
+        display: flex;
+    }
+    .hello{
+        margin-top: 282px;
+    } 
+    .hello button{
+        width: 119px;
+        text-transform: uppercase;
+    }
+    .hello button p{
+        font-weight: 700;
+    }
+    .about .one{
+        margin-left: 128px;
+        margin-top: 44px;
+    }
+    .about .flex2{
+        margin-top: 0px;
+    }
+    .about .two{
+        margin-left: 16px;
+    }
+    .about .img2{
+        margin-bottom: 0px;
+    }
+    .about .three{
+        margin-top: 0px;
+        margin-left: 16px;
+        width: 59%;
+    }
+    .about .flex .flex3 .num{
+        font-size: 64px;
+    }
+    .about .flex .flex3{
+        gap: 17px;
+    }
+    .about h2{
+        font-size: 32px;
+    }        
+    .about .flex .three p.gray{
+        margin-left: 76px;
+        font-size: 12px;
+        width: 122%;
+    }
+    .about{
+        margin-bottom: 48px;
+    }
+    .partners{
+        padding-top: 45px;
+        gap: 14px;
+    }
+    .partners .icon1{
+        margin-bottom: 20px;
+    }
+    .partners .icon2{
+        margin-bottom: 20px;
+    }
+    .work{
+        margin-left: 16px;
+        margin-right: 17px;
+    }
+    .work .lets{
+        font-size: 32px;
+        letter-spacing: 0%;
+        padding-top: 51px;
+        width: 57%;
+        margin-left: 80px;
+        margin-right: 79px;
+        line-height: 147%;
+    }
+    .service .flex{
+        gap: 8px;
+        margin-bottom: 40px;
+    }
+    .service .num{
+        font-size: 64px;
+    }
+    h2{
+        font-size: 32px;
+    }
+    .service{
+        margin-top: 82px;
+    }
+    section .card{
+        width: 100%;
+        margin-left: 32px;
+        margin-right: 32px;
+        margin-top: 0px;
+    }
+    section{
+        gap: 32px;
+    }
+    .card .text{
+        width: 88%;
+    }
+    .portfolio{
+        margin-top: 80px;
+    }
+    .portfolio .flex{
+        gap: 8px;
+    }
+    .portfolio .flex1{
+        justify-content: flex-start;
+        margin-left: 16px;
+    }
+    .portfolio .flex .num{
+        font-size: 64px;
+    }
+    .portfolio ul{
+        margin-top: 39px;
+    }
+    .flex1 .btn{
+        margin-top: 15px;
+        margin-left: 220px;
+        margin-right: 17px;
+    }
+    .portfolio .flex2{
+        margin-top: 32px;
+        padding-bottom: 70px;
+    }
+    .testmonial .img{
+        margin-left: 17px;
+        margin-right: 17px;
+        margin-top: 195px;
+    }
+    .test{
+        width: 90%;
+        margin-top: 0;
+    }
+    .testmonial .flex1{
+        gap: 8px;
+    }
+    .testmonial .flex1 .num{
+        font-size: 64px;
+        margin-top: -1000px;
+    }
+    .testmonial h2{
+        margin-top: -1000px;
+    }
+    .testmonial .znac{
+        margin-top: 115px;
+    }
+    .testmonial .basic{
+        line-height: 28px;
+        width: 96%;
+    }
+    .testmonial .text .data{
+        margin-top: -500px;
+        margin-left: 110px;
+    }
+    .text .btn{
+        flex-wrap: nowrap;
+        margin-top: 363px;
+        margin-right: 81px;
+        margin-left: 340px;
+    }
+    .contact{
+        margin-top: 0px;
+    }
+    .contact .flex{
+        margin-left: 16px;
+    }
+    .contact .flex1 .num{
+        font-size: 64px;
+    }
+    .flex41{
+        width: 70%;
+    }
+    .contact .flex4{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-bottom: 47px;
+        gap: 16px;
+    }
+    .contact .flex5{
+        margin-bottom: 0px;
+    }
+    .send .flex1{
+        margin-top: 47px;
+        width: 87%;
+    }
+    .contact{
+        background: url(img/Bg\(1\).jpg);
+    }
+    .send .flex1 p{
+        font-size: 20px;
+    }
+    .send{
+        margin-left: 16px;
+    }
+    .send input{
+        padding-right: 126px;
+    }
+    .send button{
+        margin-top: 32px;
+        margin-bottom: 35px;
+    }
+    footer p{
+        font-size: 12px;
+        margin-top: 28px;
+        margin-bottom: 28px;
+    }
+}
+
+
+
+
+
